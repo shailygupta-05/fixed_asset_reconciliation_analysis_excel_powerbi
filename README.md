@@ -23,9 +23,7 @@ Analysis of Fixed Asset Register (FAR) records and auditor-provided Physical Ver
 - [Business Insights & Key Findings](#business-insights--key-findings)
 - [Recommendations](#recommendations)
 - [Result & Conclusion](#result--conclusion)
-- [Data Quality & Limitations](#data-quality--limitations)
 - [Repository Structure](#repository-structure)
-- [How to Use the Project](#how-to-use-the-project)
 - [Detailed Project Report](#detailed-project-report)
 - [Author](#author)
 
@@ -187,23 +185,17 @@ State mapping rates use summed quantities rather than an average of branch perce
 
 The project demonstrates a real-world data analytics workflow, from Excel validation and reconciliation to PivotTable reporting and Power BI visualization. The dashboard provides visibility into verification completion and discrepancies to support follow-up decisions. No financial recovery, cost savings or improvement in reporting time is claimed because these outcomes were not measured.
 
-## Data Quality & Limitations
 
-The latest workbook contains 26 unique branch codes; all rows satisfy both quantity reconciliation identities and the recorded value identity within rounding tolerance.
-
-The historical dashboard screenshots documented in the report contain labeling errors and a source discrepancy. The Mysuru draft GAP report and screenshot show 218 excess units, whereas the latest workbook records 164 excess and 218 total PV. The underlying classification difference has not been independently resolved. Only seven Karnataka draft GAP reports were inspected for the detailed report; other branch-level source records were not independently checked.
-
-The original PBIX is not included pending verification of embedded data, internal data-source connections and publication scope. The DAX examples reproduce the published summary calculations; they are not a verified export of original measures.
 
 ## Repository Structure
 
 ```text
 fixed_asset_reconciliation_analysis_excel_powerbi/
 ├── dashboard/
-│   ├── DAX_Measures.md
-│   └── README.md
+│   ├── Iswarya Project Dashboard.pbix
+│   └── DAX_Measures.md
 ├── dataset/
-│   └── Fixed_Asset_Summary.xlsx
+│   └── Project Status.xlsx
 ├── images/
 │   ├── Consolidated.jpeg
 │   ├── Consolidated with Tooltip.jpeg
@@ -216,12 +208,6 @@ fixed_asset_reconciliation_analysis_excel_powerbi/
 └── README.md
 ```
 
-## How to Use the Project
-
-1. Review the [Excel dataset](dataset/Fixed_Asset_Summary.xlsx) for branch-level records and reconciliation totals.
-2. View the [dashboard screenshots](images/) and read the [detailed report](report/Fixed_Asset_Reconciliation_Report.pdf).
-3. To reproduce the measures, import Sheet1 in Power BI Desktop, trim the headers, set quantity fields to whole numbers and value fields to decimal numbers, and name the table `AssetSummary`.
-4. Create the [DAX measures](dashboard/DAX_Measures.md) and use state or branch code for chart axes and filters.
 
 ## Detailed Project Report
 
